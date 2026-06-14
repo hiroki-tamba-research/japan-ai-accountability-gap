@@ -1,0 +1,43 @@
+{
+  "title": "The Accountability Gap: Why Japan's AI Products Ship Without Safety Certification",
+  "description": "Position paper documenting the absence of legally binding AI safety certification in Japan. Maps the structural gap between Japan-AISI's advisory mandate, non-binding AI Business Guidelines, the penalty-free AI Promotion Act, and the functional regulatory frameworks of peer jurisdictions (EU AI Act, UK AISI, NIST AI RMF). Includes empirical evidence of evaluation infrastructure fragility (grader non-determinism in Japan-AISI's aisev tool) and analysis of governance asymmetry in the UK-Japan technology partnership.",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "creators": [
+    {
+      "name": "Tamba, Hiroki",
+      "orcid": "0009-0004-7635-0741",
+      "affiliation": "Tamba Research Academy"
+    }
+  ],
+  "license": "CC-BY-NC-ND-4.0",
+  "keywords": [
+    "AI safety",
+    "AI governance",
+    "Japan",
+    "regulatory gap",
+    "Japan-AISI",
+    "UK AISI",
+    "NIST",
+    "AI certification",
+    "evaluation reproducibility",
+    "LLM-as-judge nondeterminism"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20581782",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.20605168",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    }
+  ]
+}
